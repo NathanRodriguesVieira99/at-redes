@@ -1,0 +1,7 @@
+Trying 127.0.0.1...
+Connected to 127.0.0.1.
+Escape character is '^]'.
+BEM-VINDO AO SERVICO TCP 9004
+ECO: PING-EXERCICIO-4
+ATE LOGO
+Connection closed by foreign host.

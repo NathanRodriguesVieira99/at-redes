@@ -1,0 +1,7 @@
+{"seq_log": 1, "timestamp": "2026-12-12T13:06:30.221", "evento": "servidor_iniciado", "endereco": "127.0.0.1:9007"}
+{"seq_log": 2, "timestamp": "2026-12-12T13:06:31.606", "evento": "conexao_aceita", "conexao": 1, "cliente": "127.0.0.1:32980"}
+{"seq_log": 3, "timestamp": "2026-12-12T13:06:31.608", "evento": "frame_valido", "conexao": 1, "id": "msg-1", "declarado": 42, "recebido": 42}
+{"seq_log": 4, "timestamp": "2026-12-12T13:06:31.610", "evento": "frame_valido", "conexao": 1, "id": "msg-2", "declarado": 41, "recebido": 41}
+{"seq_log": 5, "timestamp": "2026-12-12T13:06:31.629", "evento": "conexao_encerrada", "conexao": 1}
+{"seq_log": 6, "timestamp": "2026-12-12T13:06:31.633", "evento": "conexao_aceita", "conexao": 2, "cliente": "127.0.0.1:32996"}
+{"seq_log": 7, "timestamp": "2026-12-12T13:06:31.634", "evento": "erro_tamanho_inconsistente", "conexao": 2, "declarado": 20, "recebido": 7}

@@ -1,0 +1,5 @@
+{
+  "status": "erro",
+  "codigo": "scope_denied",
+  "mensagem": "alvo 8.8.8.8 fora do escopo permitido (127.0.0.1, 172.17.0.3)"
+}

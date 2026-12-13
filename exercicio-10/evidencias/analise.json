@@ -1,0 +1,119 @@
+{
+  "pcap": "evidencias/captura.pcap",
+  "duracao_configurada_s": 12.0,
+  "primeiro_pacote_s": 0.0,
+  "ultimo_pacote_s": 0.302,
+  "pacotes_brutos": 160,
+  "total_pacotes": 75,
+  "bytes_total": 7198,
+  "protocolos": {
+    "UDP": 22,
+    "TCP": 53
+  },
+  "top_pares": [
+    {
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "proto": "TCP",
+      "porta_destino": 9010,
+      "pacotes": 28
+    },
+    {
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "proto": "UDP",
+      "porta_destino": 53,
+      "pacotes": 12
+    },
+    {
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "proto": "TCP",
+      "porta_destino": 32858,
+      "pacotes": 5
+    },
+    {
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "proto": "TCP",
+      "porta_destino": 32868,
+      "pacotes": 5
+    },
+    {
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "proto": "TCP",
+      "porta_destino": 32870,
+      "pacotes": 5
+    },
+    {
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "proto": "TCP",
+      "porta_destino": 32876,
+      "pacotes": 5
+    },
+    {
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "proto": "TCP",
+      "porta_destino": 32882,
+      "pacotes": 5
+    },
+    {
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "proto": "UDP",
+      "porta_destino": 57314,
+      "pacotes": 1
+    },
+    {
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "proto": "UDP",
+      "porta_destino": 41030,
+      "pacotes": 1
+    },
+    {
+      "src": "127.0.0.1",
+      "dst": "127.0.0.1",
+      "proto": "UDP",
+      "porta_destino": 57479,
+      "pacotes": 1
+    }
+  ],
+  "padroes_repetitivos": {
+    "dns": [
+      {
+        "src": "127.0.0.1",
+        "nome": "example.com",
+        "consultas": 9,
+        "primeira": 0.0,
+        "ultima": 0.183
+      },
+      {
+        "src": "127.0.0.1",
+        "nome": "httpbin.org",
+        "consultas": 3,
+        "primeira": 0.202,
+        "ultima": 0.239
+      }
+    ],
+    "http": [
+      {
+        "caminho": "/",
+        "requisicoes": 5
+      }
+    ]
+  },
+  "criterio_anomalia": ">=5 consultas DNS do mesmo IP ao mesmo nome dentro da captura",
+  "anomalias": [
+    {
+      "criterio": ">=5 consultas DNS do mesmo IP ao mesmo nome dentro da captura",
+      "src": "127.0.0.1",
+      "nome": "example.com",
+      "consultas": 9,
+      "janela_s": 0.183
+    }
+  ]
+}

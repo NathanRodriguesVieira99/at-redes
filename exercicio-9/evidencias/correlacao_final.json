@@ -1,0 +1,48 @@
+{
+  "log_total": 17,
+  "pcap_total": 17,
+  "total_coincide": true,
+  "log_status_counts": {
+    "200": 11,
+    "201": 1,
+    "204": 1,
+    "405": 2,
+    "404": 1,
+    "400": 1
+  },
+  "pcap_status_counts": {
+    "200": 11,
+    "201": 1,
+    "204": 1,
+    "405": 2,
+    "404": 1,
+    "400": 1
+  },
+  "status_coincide": true,
+  "log_method_path_counts": {
+    "GET /health": 7,
+    "GET /": 2,
+    "GET /items": 1,
+    "GET /items/1": 1,
+    "POST /echo": 1,
+    "PUT /items/1": 1,
+    "DELETE /items/1": 1,
+    "PATCH /health": 1,
+    "FOO /health": 1,
+    "GET /nao-existe": 1
+  },
+  "pcap_method_path_counts": {
+    "GET /health": 7,
+    "GET /": 2,
+    "GET /items": 1,
+    "GET /items/1": 1,
+    "POST /echo": 1,
+    "PUT /items/1": 1,
+    "DELETE /items/1": 1,
+    "PATCH /health": 1,
+    "FOO /health": 1,
+    "GET /nao-existe": 1
+  },
+  "method_path_coincide": true,
+  "coerente": true
+}

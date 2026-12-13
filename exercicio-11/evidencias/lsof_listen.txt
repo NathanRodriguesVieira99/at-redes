@@ -1,0 +1,4 @@
+COMMAND  PID USER   FD   TYPE DEVICE SIZE/OFF NODE NAME
+sshd    6162 root    3u  IPv4 200759      0t0  TCP *:22 (LISTEN)
+sshd    6162 root    4u  IPv6 200761      0t0  TCP *:22 (LISTEN)
+python3 6418 root    3u  IPv4 198199      0t0  TCP *:9011 (LISTEN)

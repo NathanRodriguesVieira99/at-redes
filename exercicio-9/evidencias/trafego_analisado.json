@@ -1,0 +1,148 @@
+{
+  "total_requisicoes": 17,
+  "method_counts": {
+    "GET": 12,
+    "POST": 1,
+    "PUT": 1,
+    "DELETE": 1,
+    "PATCH": 1,
+    "FOO": 1
+  },
+  "endpoint_counts": {
+    "/health": 9,
+    "/": 2,
+    "/items": 1,
+    "/items/1": 3,
+    "/echo": 1,
+    "/nao-existe": 1
+  },
+  "status_counts": {
+    "200": 11,
+    "201": 1,
+    "204": 1,
+    "405": 2,
+    "404": 1,
+    "400": 1
+  },
+  "requests": [
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 33892,
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 33898,
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 33912,
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 33914,
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 33926,
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 33932,
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 33946,
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 33960,
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 33974,
+      "method": "GET",
+      "path": "/items",
+      "status": 200
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 33980,
+      "method": "GET",
+      "path": "/items/1",
+      "status": 200
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 33996,
+      "method": "POST",
+      "path": "/echo",
+      "status": 201
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 34000,
+      "method": "PUT",
+      "path": "/items/1",
+      "status": 200
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 34010,
+      "method": "DELETE",
+      "path": "/items/1",
+      "status": 204
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 34012,
+      "method": "PATCH",
+      "path": "/health",
+      "status": 405
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 34024,
+      "method": "FOO",
+      "path": "/health",
+      "status": 405
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 34036,
+      "method": "GET",
+      "path": "/nao-existe",
+      "status": 404
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "client_port": 34042,
+      "method": "GET",
+      "path": "/health",
+      "status": 400
+    }
+  ]
+}

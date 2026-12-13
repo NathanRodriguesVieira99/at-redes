@@ -1,0 +1,5 @@
+{
+  "status": "erro",
+  "codigo": "invalid_capture_seconds",
+  "mensagem": "capture_seconds deve ser inteiro entre 1 e 10"
+}

@@ -1,0 +1,9 @@
+{"timestamp": "2026-12-12T13:06:34.546", "evento": "envio", "id": "msg-1", "seq": 1, "tentativa": 1, "bytes": 49, "timeout_s": 1.0}
+{"timestamp": "2026-12-12T13:06:34.557", "evento": "ack_recebido", "id": "msg-1", "seq": 1, "tentativa": 1, "tentativa_servidor": 1, "decorrido_s": 0.011}
+{"timestamp": "2026-12-12T13:06:34.558", "evento": "envio", "id": "msg-2", "seq": 2, "tentativa": 1, "bytes": 65, "timeout_s": 1.0}
+{"timestamp": "2026-12-12T13:06:35.561", "evento": "timeout", "id": "msg-2", "seq": 2, "tentativa": 1, "decorrido_s": 1.003}
+{"timestamp": "2026-12-12T13:06:35.563", "evento": "retransmissao", "id": "msg-2", "seq": 2, "proxima_tentativa": 2}
+{"timestamp": "2026-12-12T13:06:35.569", "evento": "envio", "id": "msg-2", "seq": 2, "tentativa": 2, "bytes": 65, "timeout_s": 1.0}
+{"timestamp": "2026-12-12T13:06:35.571", "evento": "ack_recebido", "id": "msg-2", "seq": 2, "tentativa": 2, "tentativa_servidor": 2, "decorrido_s": 0.002}
+{"timestamp": "2026-12-12T13:06:35.573", "evento": "envio", "id": "msg-3", "seq": 3, "tentativa": 1, "bytes": 68, "timeout_s": 1.0}
+{"timestamp": "2026-12-12T13:06:35.575", "evento": "ack_recebido", "id": "msg-3", "seq": 3, "tentativa": 1, "tentativa_servidor": 1, "decorrido_s": 0.002}

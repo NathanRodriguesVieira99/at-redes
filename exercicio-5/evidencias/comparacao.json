@@ -1,0 +1,24 @@
+{
+  "domain": "httpbin.org",
+  "trace_ips": [
+    "44.209.237.184"
+  ],
+  "dns_A": [
+    "44.209.237.184",
+    "3.221.253.123",
+    "54.172.45.38"
+  ],
+  "dns_AAAA": [
+    "2600:1f18:2da1:d402:54c2:29a8:4a48:2547",
+    "2600:1f18:2da1:d401:3bc4:1b7d:6e3d:8acb",
+    "2600:1f18:2da1:d400:5c03:f07e:e0be:7edd"
+  ],
+  "trace_ip_in_dns": [
+    "44.209.237.184"
+  ],
+  "trace_ip_in_A": [
+    "44.209.237.184"
+  ],
+  "trace_ip_in_AAAA": [],
+  "all_trace_ips_resolved": true
+}

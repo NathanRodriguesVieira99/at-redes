@@ -1,0 +1,73 @@
+{
+  "target": "127.0.0.1",
+  "ports_scanned": "1-10000",
+  "nmap_command": "nmap -oX - -p 1-10000 -sT -sV --version-light -T4 127.0.0.1",
+  "hosts": [
+    "127.0.0.1"
+  ],
+  "open_ports": [
+    {
+      "host": "127.0.0.1",
+      "protocol": "tcp",
+      "port": 22,
+      "state": "open",
+      "service": "ssh",
+      "product": "OpenSSH",
+      "version": "9.6p1 Ubuntu 3ubuntu13.20",
+      "extrainfo": "Ubuntu Linux; protocol 2.0",
+      "reason": "syn-ack",
+      "ss_correlation": [
+        {
+          "local_address": "0.0.0.0",
+          "process": "sshd",
+          "pid": 6162,
+          "linha_ss": "LISTEN 0      128          0.0.0.0:22        0.0.0.0:*    users:((\"sshd\",pid=6162,fd=3))"
+        },
+        {
+          "local_address": "[::]",
+          "process": "sshd",
+          "pid": 6162,
+          "linha_ss": "LISTEN 0      128             [::]:22           [::]:*    users:((\"sshd\",pid=6162,fd=4))"
+        }
+      ],
+      "correlacionado": true
+    },
+    {
+      "host": "127.0.0.1",
+      "protocol": "tcp",
+      "port": 9011,
+      "state": "open",
+      "service": "http",
+      "product": "SimpleHTTPServer",
+      "version": "0.6",
+      "extrainfo": "Python 3.12.3",
+      "reason": "syn-ack",
+      "ss_correlation": [
+        {
+          "local_address": "0.0.0.0",
+          "process": "python3",
+          "pid": 6418,
+          "linha_ss": "LISTEN 0      5            0.0.0.0:9011      0.0.0.0:*    users:((\"python3\",pid=6418,fd=3))"
+        }
+      ],
+      "correlacionado": true
+    }
+  ],
+  "correlated_ports": 2,
+  "exposures": [
+    {
+      "port": 9011,
+      "local_address": "0.0.0.0",
+      "process": "python3",
+      "pid": 6418,
+      "service": "http",
+      "risco": "HTTP de arquivos acessivel em todas as interfaces, sem autenticacao/TLS e com listagem de diretorio"
+    }
+  ],
+  "mitigation": {
+    "immediate": "restringir o bind do servico HTTP para 127.0.0.1",
+    "command": "python3 -m http.server 9011 --bind 127.0.0.1",
+    "network_control": "bloquear a porta 9011 fora do loopback com firewall do host/rede",
+    "if_remote_needed": "publicar atras de proxy reverso com autenticacao e TLS, sem listagem de diretorio"
+  }
+}

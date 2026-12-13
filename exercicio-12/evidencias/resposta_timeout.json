@@ -1,0 +1,11 @@
+{
+  "evento": "teste_timeout",
+  "requisicao_enviada": "{\"action\":\"diagnose\" (sem newline)",
+  "timeout_configurado_agente_s": null,
+  "decorrido_s": 3.007,
+  "resposta": {
+    "status": "erro",
+    "codigo": "timeout",
+    "mensagem": "tempo esgotado ao ler a requisicao"
+  }
+}

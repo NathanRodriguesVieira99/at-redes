@@ -1,0 +1,183 @@
+== Info: Host httpbin.org:443 was resolved.
+== Info: IPv6: (none)
+== Info: IPv4: 44.209.237.184, 3.221.253.123, 54.172.45.38
+== Info:   Trying 44.209.237.184:443...
+== Info: Connected to httpbin.org (44.209.237.184) port 443
+== Info: ALPN: curl offers http/1.1
+=> Send SSL data, 5 bytes (0x5)
+0000: .....
+== Info: TLSv1.3 (OUT), TLS handshake, Client hello (1):
+=> Send SSL data, 512 bytes (0x200)
+0000: .......8T.@......f....\8+.a....KaVYPk. .A.o..b..R..RJ..........H
+0040: yW.R.E..>.......,.0.........+./...$.(.k.#.'.g.....9.....3.....=.
+0080: <.5./.....u.........httpbin.org.................................
+00c0: ........http/1.1.........1.....*.(..............................
+0100: ...........+........-.....3.&.$... 3@z..V.|o.B...*..J.e...C....|
+0140: ................................................................
+0180: ................................................................
+01c0: ................................................................
+== Info:  CAfile: /etc/ssl/certs/ca-certificates.crt
+== Info:  CApath: /etc/ssl/certs
+<= Recv SSL data, 5 bytes (0x5)
+0000: ....z
+== Info: TLSv1.3 (IN), TLS handshake, Server hello (2):
+<= Recv SSL data, 122 bytes (0x7a)
+0000: ...v....f.g..).S0......>J.}..v......iE .A.o..b..R..RJ..........H
+0040: yW.R.E.......3.$... 43...X.....:u.......hza........1.+....
+<= Recv SSL data, 5 bytes (0x5)
+0000: .....
+<= Recv SSL data, 5 bytes (0x5)
+0000: ....N
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+== Info: TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+<= Recv SSL data, 21 bytes (0x15)
+0000: .............http/1.1
+== Info: TLSv1.3 (IN), TLS handshake, Certificate (11):
+<= Recv SSL data, 3494 bytes (0xda6)
+0000: ...........0...0..^........._.|..Xc...."e...0...*.H.=...031.0...
+0040: U....US1.0...U....Let's Encrypt1.0...U....YE20...261105192140Z..
+0080: 270203192139Z0)1'0%..U....httpbin.hbin02.postmanlabs.com0Y0...*.
+00c0: H.=....*.H.=....B...x.......a..)....!.3....:....F....p.fl......*
+0100: N"u9A....y.)......'...Z0..V0...U...........0...U.%..0...+.......
+0140: 0...U.......0.0...U......%...v..s.d..%..)....0...U.#..0....Y..."
+0180: ...7H.v.....U.03..+........'0%0#..+.....0...http://ye2.i.lencr.o
+01c0: rg/0W..U...P0N..eu.httpbin.org..httpbin.hbin02.postmanlabs.com..
+0200: httpbin.org..www.httpbin.org0...U. ..0.0...g.....0...U...'0%0#.!
+0240: ....http://ye2.c.lencr.org/36.crl0.....+.....y............~.Ynl3
+0280: ...Yr.V.....Jv..=..;..8(.<.Y.....^s........K.-...G0E.!..c..l..#.
+02c0: -2.;.>.Z.eR..z*E........ ..j]b~&.Rzh1...{..'.....q./.Q:...v.....
+0300: ..S.jJ..WI.....,....d............^s......G0E.!.....~bl...%....Ud
+0340: UZ.a.........[.. sE.BsF..*#....Ps.H...k.......&[\0...*.H.=....h.
+0380: 0e.1.....=h.m"..i1W.d..w..T.H.]..?)..1.|......~.oo....0.5C.a..-.
+03c0: ......K....4...zq.-x .....R...U..m..PW......0...0..........M..].
+0400: .xLP|.{X...0...*.H.=...0.1.0...U....US1.0...U....ISRG1.0...U....
+0440: Root YE0...250903000000Z..280902235959Z031.0...U....US1.0...U...
+0480: .Let's Encrypt1.0...U....YE20v0...*.H.=....+...".b..q..3.......{
+04c0: wt.-..8..dt4...S>.6.....&.E..U..yo.......[.!..........4..v...]..
+0500: .U.....b..W...=>.......0..0...U...........0...U.%..0...+.......0
+0540: ...U.......0.......0...U.......Y..."...7H.v.....U.0...U.#..0....
+0580: .&Z..L.5c..#.:.V.OV02..+........&0$0"..+.....0...http://ye.i.len
+05c0: cr.org/0...U. ..0.0...g.....0'..U... 0.0.......http://ye.c.lencr
+0600: .org/0...*.H.=....i.0f.1..r|9u.K7...u..B..+R$L.$....3z.h..{.....
+0640: ..sg.8}.'.1..3........a.mT.....oa...i:.:.{mA.U.x"..e.'?..p.(....
+0680: .0...0..+.........!e.4.......p_.:0...*.H.=...0O1.0...U....US1)0'
+06c0: ..U... Internet Security Research Group1.0...U....ISRG Root X20.
+0700: ..260513000000Z..320902235959Z0.1.0...U....US1.0...U....ISRG1.0.
+0740: ..U....Root YE0v0...*.H.=....+...".b..<......jq.h...#w...{..I9..
+0780: L.b..0..|..D.1..N..X...! ...3..7vo..$.. =8c,..Nsj...d...M.?.Hhy.
+07c0: 5..>.....0..0...U...........0...U.%..0...+.......0...U.......0..
+0800: ..0...U........&Z..L.5c..#.:.V.OV0...U.#..0...|B...KH;......m..r
+0840: 7.02..+........&0$0"..+.....0...http://x2.i.lencr.org/0...U. ..0
+0880: .0...g.....0'..U... 0.0.......http://x2.c.lencr.org/0...*.H.=...
+08c0: .i.0f.1..5.`...M.....h..=g........N.N..[....ew.....x.MF..1..&..I
+0900: ...6%.^H.....$.L_.z..1~6g.4r.T.........i.:v....t0..p0..X.......l
+0940: ...'...{..:....0...*.H........0O1.0...U....US1)0'..U... Internet
+0980:  Security Research Group1.0...U....ISRG Root X10...260513000000Z
+09c0: ..320902235959Z0O1.0...U....US1)0'..U... Internet Security Resea
+0a00: rch Group1.0...U....ISRG Root X20v0...*.H.=....+...".b..........
+0a40: .J..J>\.w..g........Z....q`..E........*......2......8..E..jn..w.
+0a80: .Q}"..n.[w...A.9.u.h.......0..0...U...........0...U.%..0...+....
+0ac0: .....+.......0...U.......0....0...U......|B...KH;......m..r7.0..
+0b00: .U.#..0...y.Y.{....s.....X...n02..+........&0$0"..+.....0...http
+0b40: ://x1.i.lencr.org/0...U. ..0.0...g.....0'..U... 0.0.......http:/
+0b80: /x1.c.lencr.org/0...*.H.............=.{....M.%t...z.>1].......v.
+0bc0: G...a.N....a.uM^....Ab.u.9"$.....m.....eY..\.(...+..^.3....~g.G.
+0c00: ...Y;.F.M.m4.%.L...o...YB6.+]S`.6..>`s_l..........'&4...K#...!2.
+0c40: .v.H....,5>.t......F.......f?u_y"...H.f'....tH.]{..?n.%Di....i.b
+0c80: ..uy..@D8...n.R..Fp...}A\.Q.....iY~t6.......ua..O..x....l.5*....
+0cc0: ..E(0N.^.......K.....Q.....aLw..............]y..1-.o..%....I....
+0d00: 4.h.a....X.U.....0Br.sS.z......U..K..g2.#?....0/qX.w....n.......
+0d40: ..fE......w.H..YpF.......2....F........c.r..... ..5%...v.H...e..
+0d80: M=&C.._ 80@"i..\...De.g\.l*'..........
+== Info: TLSv1.3 (IN), TLS handshake, CERT verify (15):
+<= Recv SSL data, 78 bytes (0x4e)
+0000: ...J...F0D. *.ij-...F.ryO...s:6.p.....wft.... (`.r{...>.A...5...
+0040: .....&....z..q
+== Info: TLSv1.3 (IN), TLS handshake, Finished (20):
+<= Recv SSL data, 52 bytes (0x34)
+0000: ...0bD...W.E]l.5.........j@...}o|.6B...]....pi,..._.
+=> Send SSL data, 5 bytes (0x5)
+0000: .....
+== Info: TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+=> Send SSL data, 1 bytes (0x1)
+0000: .
+=> Send SSL data, 5 bytes (0x5)
+0000: ....E
+=> Send SSL data, 1 bytes (0x1)
+0000: .
+== Info: TLSv1.3 (OUT), TLS handshake, Finished (20):
+=> Send SSL data, 52 bytes (0x34)
+0000: ...0......YI.i2=.....h.q.o_....*.Y)..o.uZ..m.)X._cv.
+== Info: SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / X25519 / id-ecPublicKey
+== Info: ALPN: server accepted http/1.1
+== Info: Server certificate:
+== Info:  subject: CN=httpbin.hbin02.postmanlabs.com
+== Info:  start date: Nov  5 19:21:40 2026 GMT
+== Info:  expire date: Feb  3 19:21:39 2027 GMT
+== Info:  subjectAltName: host "httpbin.org" matched cert's "httpbin.org"
+== Info:  issuer: C=US; O=Let's Encrypt; CN=YE2
+== Info:  SSL certificate verify ok.
+== Info:   Certificate level 0: Public key type EC/prime256v1 (256/128 Bits/secBits), signed using ecdsa-with-SHA384
+== Info:   Certificate level 1: Public key type EC/secp384r1 (384/192 Bits/secBits), signed using ecdsa-with-SHA384
+== Info:   Certificate level 2: Public key type EC/secp384r1 (384/192 Bits/secBits), signed using ecdsa-with-SHA384
+== Info:   Certificate level 3: Public key type EC/secp384r1 (384/192 Bits/secBits), signed using ecdsa-with-SHA384
+== Info: using HTTP/1.x
+=> Send SSL data, 5 bytes (0x5)
+0000: ....e
+=> Send SSL data, 1 bytes (0x1)
+0000: .
+=> Send header, 84 bytes (0x54)
+0000: GET /redirect/1 HTTP/1.1
+001a: Host: httpbin.org
+002d: User-Agent: curl/8.5.0
+0045: Accept: */*
+0052: 
+<= Recv SSL data, 5 bytes (0x5)
+0000: .....
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+== Info: TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+<= Recv SSL data, 246 bytes (0xf6)
+0000: .........3.3....r.O.q%1.yk..7..........y.~..a^S..f?..1<5........
+0040: y.....8..\;.8Y....b:P..5.,.#......K.h..p.B.ha.l=G#\[......).....
+0080: .Dii.....N.>...%....h.....@.9..7c.........e...3.Z~.!.F~i6T...P..
+00c0: .j|.$.e......Q.......'....W...".y.4.3+,w|"..T.....::..
+== Info: TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+<= Recv SSL data, 246 bytes (0xf6)
+0000: ................r.O.q%1.yk..7.......Pu...dG......v..gP.9.2...{].
+0040: 2.:;.[.?.j.fL..$...C..........Z.i.8..oa2.i-R.....:......&]._.\.g
+0080: ...K.4.....!..f.)......3..w....i.!)..S.(.B#..5..}Z1....J........
+00c0: .....d=..0.(...:.^...6..2...c.j.....rf.e@.W.......::..
+== Info: old SSL session ID is stale, removing
+<= Recv SSL data, 5 bytes (0x5)
+0000: ....4
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+<= Recv header, 20 bytes (0x14)
+0000: HTTP/1.1 302 Found
+<= Recv header, 40 bytes (0x28)
+0000: access-control-allow-credentials: true
+<= Recv header, 32 bytes (0x20)
+0000: access-control-allow-origin: *
+<= Recv header, 91 bytes (0x5b)
+0000: access-control-expose-headers: Retry-After, RateLimit, RateLimit
+0040: -Policy, WWW-Authenticate
+<= Recv header, 21 bytes (0x15)
+0000: content-length: 215
+<= Recv header, 40 bytes (0x28)
+0000: content-type: text/html; charset=utf-8
+<= Recv header, 16 bytes (0x10)
+0000: location: /get
+<= Recv header, 33 bytes (0x21)
+0000: x-content-type-options: nosniff
+<= Recv header, 37 bytes (0x25)
+0000: date: Sat, 12 Dec 2026 14:06:32 GMT
+<= Recv header, 2 bytes (0x2)
+0000: 
+<= Recv data, 215 bytes (0xd7)
+0000: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">.<title>R
+0040: edirecting...</title>.<h1>Redirecting...</h1>.<p>You should be r
+0080: edirected automatically to target URL: <a href="/get">/get</a>. 
+00c0:  If not click the link.
+== Info: Connection #0 to host httpbin.org left intact

@@ -1,0 +1,5 @@
+{
+  "status": "erro",
+  "codigo": "invalid_action",
+  "mensagem": "action deve ser 'diagnose'"
+}

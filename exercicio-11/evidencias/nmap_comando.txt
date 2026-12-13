@@ -1,0 +1,1 @@
+nmap -oX - -p 1-10000 -sT -sV --version-light -T4 127.0.0.1

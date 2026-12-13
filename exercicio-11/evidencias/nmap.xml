@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Sat Dec 12 13:06:52 2026 as: nmap -oX - -p 1-10000 -sT -sV -&#45;version-light -T4 127.0.0.1 -->
+<nmaprun scanner="nmap" args="nmap -oX - -p 1-10000 -sT -sV -&#45;version-light -T4 127.0.0.1" start="1797080812" startstr="Sat Dec 12 13:06:52 2026" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="connect" protocol="tcp" numservices="10000" services="1-10000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<host starttime="1797080812" endtime="1797080818"><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="127.0.0.1" addrtype="ipv4"/>
+<hostnames>
+<hostname name="localhost" type="PTR"/>
+</hostnames>
+<ports><extraports state="closed" count="9998">
+<extrareasons reason="conn-refused" count="9998" proto="tcp" ports="1-21,23-9010,9012-10000"/>
+</extraports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="ssh" product="OpenSSH" version="9.6p1 Ubuntu 3ubuntu13.20" extrainfo="Ubuntu Linux; protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:9.6p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service></port>
+<port protocol="tcp" portid="9011"><state state="open" reason="syn-ack" reason_ttl="0"/><service name="http" product="SimpleHTTPServer" version="0.6" extrainfo="Python 3.12.3" method="probed" conf="10"><cpe>cpe:/a:python:simplehttpserver:0.6</cpe></service></port>
+</ports>
+<times srtt="98" rttvar="85" to="100000"/>
+</host>
+<runstats><finished time="1797080818" timestr="Sat Dec 12 13:06:58 2026" summary="Nmap done at Sat Dec 12 13:06:58 2026; 1 IP address (1 host up) scanned in 6.40 seconds" elapsed="6.40" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

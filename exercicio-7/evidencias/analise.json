@@ -1,0 +1,184 @@
+{
+  "pcap": "evidencias/trafego.pcap",
+  "pacotes_tcp_com_payload": 6,
+  "conexoes": [
+    {
+      "cliente": "127.0.0.1",
+      "porta_cliente": 32980,
+      "pacotes_com_payload": 4,
+      "bytes_cliente_para_servidor": 91,
+      "bytes_servidor_para_cliente": 146,
+      "frames_cliente": [
+        {
+          "frame": 1,
+          "rotulo": "cliente->servidor",
+          "tamanho_declarado": 42,
+          "tamanho_recebido": 42,
+          "status": "OK",
+          "json": {
+            "id": "msg-1",
+            "texto": "primeira mensagem"
+          }
+        },
+        {
+          "frame": 2,
+          "rotulo": "cliente->servidor",
+          "tamanho_declarado": 41,
+          "tamanho_recebido": 41,
+          "status": "OK",
+          "json": {
+            "id": "msg-2",
+            "texto": "segunda mensagem"
+          }
+        }
+      ],
+      "frames_servidor": [
+        {
+          "frame": 1,
+          "rotulo": "servidor->cliente",
+          "tamanho_declarado": 69,
+          "tamanho_recebido": 69,
+          "status": "OK",
+          "json": {
+            "status": "ok",
+            "id": "msg-1",
+            "declarado": 42,
+            "recebido": 42,
+            "conexao": 1
+          }
+        },
+        {
+          "frame": 2,
+          "rotulo": "servidor->cliente",
+          "tamanho_declarado": 69,
+          "tamanho_recebido": 69,
+          "status": "OK",
+          "json": {
+            "status": "ok",
+            "id": "msg-2",
+            "declarado": 41,
+            "recebido": 41,
+            "conexao": 1
+          }
+        }
+      ],
+      "inconsistencias": []
+    },
+    {
+      "cliente": "127.0.0.1",
+      "porta_cliente": 32996,
+      "pacotes_com_payload": 2,
+      "bytes_cliente_para_servidor": 11,
+      "bytes_servidor_para_cliente": 124,
+      "frames_cliente": [
+        {
+          "frame": 1,
+          "rotulo": "cliente->servidor",
+          "tamanho_declarado": 20,
+          "tamanho_recebido": 7,
+          "status": "INCONSISTENTE",
+          "detalhe": "fluxo terminou antes dos bytes declarados"
+        }
+      ],
+      "frames_servidor": [
+        {
+          "frame": 1,
+          "rotulo": "servidor->cliente",
+          "tamanho_declarado": 120,
+          "tamanho_recebido": 120,
+          "status": "OK",
+          "json": {
+            "status": "erro",
+            "erro": "tamanho declarado nao corresponde aos bytes recebidos",
+            "declarado": 20,
+            "recebido": 7,
+            "conexao": 2
+          }
+        }
+      ],
+      "inconsistencias": [
+        {
+          "frame": 1,
+          "rotulo": "cliente->servidor",
+          "tamanho_declarado": 20,
+          "tamanho_recebido": 7,
+          "status": "INCONSISTENTE",
+          "detalhe": "fluxo terminou antes dos bytes declarados"
+        }
+      ]
+    }
+  ],
+  "eventos_servidor": [
+    {
+      "seq_log": 1,
+      "timestamp": "2026-12-12T13:06:30.221",
+      "evento": "servidor_iniciado",
+      "endereco": "127.0.0.1:9007"
+    },
+    {
+      "seq_log": 2,
+      "timestamp": "2026-12-12T13:06:31.606",
+      "evento": "conexao_aceita",
+      "conexao": 1,
+      "cliente": "127.0.0.1:32980"
+    },
+    {
+      "seq_log": 3,
+      "timestamp": "2026-12-12T13:06:31.608",
+      "evento": "frame_valido",
+      "conexao": 1,
+      "id": "msg-1",
+      "declarado": 42,
+      "recebido": 42
+    },
+    {
+      "seq_log": 4,
+      "timestamp": "2026-12-12T13:06:31.610",
+      "evento": "frame_valido",
+      "conexao": 1,
+      "id": "msg-2",
+      "declarado": 41,
+      "recebido": 41
+    },
+    {
+      "seq_log": 5,
+      "timestamp": "2026-12-12T13:06:31.629",
+      "evento": "conexao_encerrada",
+      "conexao": 1
+    },
+    {
+      "seq_log": 6,
+      "timestamp": "2026-12-12T13:06:31.633",
+      "evento": "conexao_aceita",
+      "conexao": 2,
+      "cliente": "127.0.0.1:32996"
+    },
+    {
+      "seq_log": 7,
+      "timestamp": "2026-12-12T13:06:31.634",
+      "evento": "erro_tamanho_inconsistente",
+      "conexao": 2,
+      "declarado": 20,
+      "recebido": 7
+    }
+  ],
+  "correlacao": {
+    "frames_validos_no_servidor": 2,
+    "frames_validos_no_pcap": 2,
+    "contagem_valida_coincide": true,
+    "erros_de_tamanho_no_servidor": 1,
+    "inconsistencias_no_pcap": 1,
+    "detalhe_erros_servidor": [
+      {
+        "declarado": 20,
+        "recebido": 7
+      }
+    ],
+    "detalhe_inconsistencias_pcap": [
+      {
+        "declarado": 20,
+        "recebido": 7
+      }
+    ]
+  }
+}

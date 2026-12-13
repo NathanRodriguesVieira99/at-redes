@@ -1,0 +1,3 @@
+host;hostname;hostname_type;protocol;port;name;state;product;extrainfo;reason;version;conf;cpe
+127.0.0.1;localhost;PTR;tcp;22;ssh;open;OpenSSH;"Ubuntu Linux; protocol 2.0";syn-ack;9.6p1 Ubuntu 3ubuntu13.20;10;cpe:/o:linux:linux_kernel
+127.0.0.1;localhost;PTR;tcp;9011;http;open;SimpleHTTPServer;Python 3.12.3;syn-ack;0.6;10;cpe:/a:python:simplehttpserver:0.6

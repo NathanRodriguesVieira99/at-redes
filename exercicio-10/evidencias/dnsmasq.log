@@ -1,0 +1,5 @@
+Dec 12 13:06:39 dnsmasq[6348]: started, version 2.91 cache disabled
+Dec 12 13:06:39 dnsmasq[6348]: compile time options: IPv6 GNU-getopt DBus no-UBus i18n IDN2 DHCP DHCPv6 no-Lua TFTP conntrack ipset nftset auth DNSSEC loop-detect inotify dumpfile
+Dec 12 13:06:39 dnsmasq[6348]: using nameserver 1.1.1.1#53
+Dec 12 13:06:39 dnsmasq[6348]: read /etc/hosts - 9 names
+Dec 12 13:06:52 dnsmasq[6348]: exiting on receipt of SIGTERM

@@ -1,0 +1,64 @@
+{
+  "total_requisicoes": 17,
+  "endpoint_counts": {
+    "/health": 9,
+    "/": 2,
+    "/items": 1,
+    "/items/1": 3,
+    "/echo": 1,
+    "/nao-existe": 1
+  },
+  "endpoint_mais_acessado": {
+    "endpoint": "/health",
+    "count": 9
+  },
+  "method_counts": {
+    "GET": 12,
+    "POST": 1,
+    "PUT": 1,
+    "DELETE": 1,
+    "PATCH": 1,
+    "FOO": 1
+  },
+  "status_counts": {
+    "200": 11,
+    "201": 1,
+    "204": 1,
+    "405": 2,
+    "404": 1,
+    "400": 1
+  },
+  "invalid_methods": {
+    "PATCH": {
+      "count": 1,
+      "status": {
+        "405": 1
+      }
+    },
+    "FOO": {
+      "count": 1,
+      "status": {
+        "405": 1
+      }
+    }
+  },
+  "anomaly_criterion": ">=3 requisicoes do mesmo IP ao mesmo endpoint em janela de 5 s",
+  "anomalies": [
+    {
+      "client_ip": "127.0.0.1",
+      "endpoint": "/health",
+      "requisicoes_na_janela": 9,
+      "janela_s": 5.0,
+      "primeira": "2026-12-12T13:06:37.534000+00:00",
+      "ultima": "2026-12-12T13:06:37.624000+00:00"
+    },
+    {
+      "client_ip": "127.0.0.1",
+      "endpoint": "/items/1",
+      "requisicoes_na_janela": 3,
+      "janela_s": 5.0,
+      "primeira": "2026-12-12T13:06:37.586000+00:00",
+      "ultima": "2026-12-12T13:06:37.603000+00:00"
+    }
+  ]
+}

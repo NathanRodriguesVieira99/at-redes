@@ -1,0 +1,109 @@
+[
+  {
+    "trace": "evidencias/trace_sem_redirect.txt",
+    "transactions": [
+      {
+        "start_line": "GET /redirect/1 HTTP/1.1",
+        "headers": {
+          "host": "httpbin.org",
+          "user-agent": "curl/8.5.0",
+          "accept": "*/*"
+        },
+        "main_headers": {
+          "content-type": "text/html; charset=utf-8",
+          "content-length": "215",
+          "location": "/get",
+          "date": "Sat, 12 Dec 2026 14:06:32 GMT",
+          "access-control-allow-origin": "*"
+        },
+        "method": "GET",
+        "target": "/redirect/1",
+        "http_version": "1.1",
+        "remote_ip": "44.209.237.184",
+        "remote_port": 443,
+        "connected_host": "httpbin.org",
+        "status": 302,
+        "reason": "Found",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "Retry-After, RateLimit, RateLimit -Policy, WWW-Authenticate",
+          "content-length": "215",
+          "content-type": "text/html; charset=utf-8",
+          "location": "/get",
+          "x-content-type-options": "nosniff",
+          "date": "Sat, 12 Dec 2026 14:06:32 GMT"
+        }
+      }
+    ]
+  },
+  {
+    "trace": "evidencias/trace_com_redirect.txt",
+    "transactions": [
+      {
+        "start_line": "GET /redirect/1 HTTP/1.1",
+        "headers": {
+          "host": "httpbin.org",
+          "user-agent": "curl/8.5.0",
+          "accept": "*/*"
+        },
+        "main_headers": {
+          "content-type": "text/html; charset=utf-8",
+          "content-length": "215",
+          "location": "/get",
+          "date": "Sat, 12 Dec 2026 14:06:32 GMT",
+          "access-control-allow-origin": "*"
+        },
+        "method": "GET",
+        "target": "/redirect/1",
+        "http_version": "1.1",
+        "remote_ip": "44.209.237.184",
+        "remote_port": 443,
+        "connected_host": "httpbin.org",
+        "status": 302,
+        "reason": "Found",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "Retry-After, RateLimit, RateLimit -Policy, WWW-Authenticate",
+          "content-length": "215",
+          "content-type": "text/html; charset=utf-8",
+          "location": "/get",
+          "x-content-type-options": "nosniff",
+          "date": "Sat, 12 Dec 2026 14:06:32 GMT"
+        }
+      },
+      {
+        "start_line": "GET /get HTTP/1.1",
+        "headers": {
+          "host": "httpbin.org",
+          "user-agent": "curl/8.5.0",
+          "accept": "*/*"
+        },
+        "main_headers": {
+          "content-type": "application/json",
+          "content-length": "201",
+          "date": "Sat, 12 Dec 2026 14:06:33 GMT",
+          "access-control-allow-origin": "*"
+        },
+        "method": "GET",
+        "target": "/get",
+        "http_version": "1.1",
+        "remote_ip": "44.209.237.184",
+        "remote_port": 443,
+        "connected_host": "httpbin.org",
+        "status": 200,
+        "reason": "OK",
+        "response_headers": {
+          "access-control-allow-credentials": "true",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "Retry-After, RateLimit, RateLimit -Policy, WWW-Authenticate",
+          "content-length": "201",
+          "content-type": "application/json",
+          "x-content-type-options": "nosniff",
+          "date": "Sat, 12 Dec 2026 14:06:33 GMT"
+        }
+      }
+    ]
+  }
+]

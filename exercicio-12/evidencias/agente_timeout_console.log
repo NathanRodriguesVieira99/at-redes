@@ -1,0 +1,3 @@
+{"timestamp": "2026-12-12T14:12:54.154+00:00", "evento": "agente_iniciado", "endereco": "127.0.0.1:9013"}
+{"timestamp": "2026-12-12T14:12:57.206+00:00", "evento": "timeout", "cliente": "127.0.0.1:46326"}
+{"timestamp": "2026-12-12T14:12:57.209+00:00", "evento": "resposta_enviada", "cliente": "127.0.0.1:46326", "status": "erro", "bytes": 90}

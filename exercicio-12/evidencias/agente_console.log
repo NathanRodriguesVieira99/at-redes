@@ -1,0 +1,11 @@
+{"timestamp": "2026-12-12T14:12:50.600+00:00", "evento": "agente_iniciado", "endereco": "127.0.0.1:9012"}
+{"timestamp": "2026-12-12T14:12:50.674+00:00", "evento": "requisicao_valida", "cliente": "127.0.0.1:60198", "request": {"dns_name": "example.com", "scan_target": "127.0.0.1", "scan_target_ip": "127.0.0.1", "scan_ports": [22, 9012], "capture_seconds": 3}}
+{"timestamp": "2026-12-12T14:12:50.888+00:00", "evento": "conexao_sem_dados", "cliente": "127.0.0.1:60214", "detalhe": "conexao aberta e encerrada sem requisicao (sonda TCP)"}
+{"timestamp": "2026-12-12T14:12:50.937+00:00", "evento": "conexao_sem_dados", "cliente": "127.0.0.1:60222", "detalhe": "conexao aberta e encerrada sem requisicao (sonda TCP)"}
+{"timestamp": "2026-12-12T14:12:53.699+00:00", "evento": "resposta_enviada", "cliente": "127.0.0.1:60198", "status": "ok", "bytes": 2040}
+{"timestamp": "2026-12-12T14:12:53.745+00:00", "evento": "requisicao_rejeitada", "cliente": "127.0.0.1:51980", "codigo": "scope_denied", "mensagem": "alvo 8.8.8.8 fora do escopo permitido (127.0.0.1, 172.17.0.3)"}
+{"timestamp": "2026-12-12T14:12:53.748+00:00", "evento": "resposta_enviada", "cliente": "127.0.0.1:51980", "status": "erro", "bytes": 122}
+{"timestamp": "2026-12-12T14:12:53.794+00:00", "evento": "requisicao_rejeitada", "cliente": "127.0.0.1:51988", "codigo": "invalid_action", "mensagem": "action deve ser 'diagnose'"}
+{"timestamp": "2026-12-12T14:12:53.797+00:00", "evento": "resposta_enviada", "cliente": "127.0.0.1:51988", "status": "erro", "bytes": 89}
+{"timestamp": "2026-12-12T14:12:53.842+00:00", "evento": "requisicao_rejeitada", "cliente": "127.0.0.1:52004", "codigo": "invalid_capture_seconds", "mensagem": "capture_seconds deve ser inteiro entre 1 e 10"}
+{"timestamp": "2026-12-12T14:12:53.845+00:00", "evento": "resposta_enviada", "cliente": "127.0.0.1:52004", "status": "erro", "bytes": 117}

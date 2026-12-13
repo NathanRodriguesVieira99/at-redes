@@ -1,0 +1,9 @@
+{"timestamp": "2026-12-12T13:06:33.544", "evento": "servidor_iniciado", "endereco": "127.0.0.1:9008", "drop_first": "msg-2"}
+{"timestamp": "2026-12-12T13:06:34.546", "evento": "recebido", "id": "msg-1", "seq": 1, "tentativa": 1, "cliente": "127.0.0.1:43467", "bytes": 49}
+{"timestamp": "2026-12-12T13:06:34.557", "evento": "ack_enviado", "id": "msg-1", "seq": 1, "tentativa": 1, "destino": "127.0.0.1:43467"}
+{"timestamp": "2026-12-12T13:06:34.559", "evento": "recebido", "id": "msg-2", "seq": 2, "tentativa": 1, "cliente": "127.0.0.1:43467", "bytes": 65}
+{"timestamp": "2026-12-12T13:06:34.561", "evento": "drop_simulado", "id": "msg-2", "seq": 2, "tentativa": 1, "motivo": "primeira copia descartada de proposito"}
+{"timestamp": "2026-12-12T13:06:35.569", "evento": "recebido", "id": "msg-2", "seq": 2, "tentativa": 2, "cliente": "127.0.0.1:43467", "bytes": 65}
+{"timestamp": "2026-12-12T13:06:35.571", "evento": "ack_enviado", "id": "msg-2", "seq": 2, "tentativa": 2, "destino": "127.0.0.1:43467"}
+{"timestamp": "2026-12-12T13:06:35.573", "evento": "recebido", "id": "msg-3", "seq": 3, "tentativa": 1, "cliente": "127.0.0.1:43467", "bytes": 68}
+{"timestamp": "2026-12-12T13:06:35.575", "evento": "ack_enviado", "id": "msg-3", "seq": 3, "tentativa": 1, "destino": "127.0.0.1:43467"}

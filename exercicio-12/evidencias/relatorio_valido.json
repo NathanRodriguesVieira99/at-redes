@@ -1,0 +1,163 @@
+{
+  "status": "ok",
+  "report": {
+    "generated_at": "2026-12-12T14:12:53.698+00:00",
+    "hostname": "4840909ebcae",
+    "addresses": {
+      "ipv4": [
+        {
+          "interface": "lo",
+          "address": "127.0.0.1/8"
+        },
+        {
+          "interface": "eth0@if14",
+          "address": "172.17.0.3/16"
+        }
+      ],
+      "ipv6": [
+        {
+          "interface": "lo",
+          "address": "::1/128"
+        }
+      ]
+    },
+    "default_routes": {
+      "ipv4": [
+        "default via 172.17.0.1 dev eth0 "
+      ],
+      "ipv6": []
+    },
+    "listening_ports": [
+      {
+        "local_address": "127.0.0.1",
+        "port": 9012,
+        "family": "IPv4",
+        "processes": [
+          {
+            "process": "python3",
+            "pid": 6210
+          }
+        ]
+      },
+      {
+        "local_address": "0.0.0.0",
+        "port": 22,
+        "family": "IPv4",
+        "processes": [
+          {
+            "process": "sshd",
+            "pid": 6092
+          }
+        ]
+      },
+      {
+        "local_address": "[::]",
+        "port": 22,
+        "family": "IPv6",
+        "processes": [
+          {
+            "process": "sshd",
+            "pid": 6092
+          }
+        ]
+      }
+    ],
+    "tcp_tests": [
+      {
+        "host": "127.0.0.1",
+        "port": 22,
+        "status": "open",
+        "detalhe": "",
+        "decorrido_ms": 1.3
+      },
+      {
+        "host": "127.0.0.1",
+        "port": 9012,
+        "status": "open",
+        "detalhe": "",
+        "decorrido_ms": 1.8
+      },
+      {
+        "host": "::1",
+        "port": 22,
+        "status": "open",
+        "detalhe": "",
+        "decorrido_ms": 1.1
+      },
+      {
+        "host": "::1",
+        "port": 9012,
+        "status": "closed",
+        "detalhe": "Connection refused",
+        "decorrido_ms": 0.5
+      }
+    ],
+    "dns": {
+      "domain": "example.com",
+      "nameserver": "1.1.1.1",
+      "A": [
+        "172.66.147.243",
+        "104.20.23.154"
+      ],
+      "AAAA": [
+        "2606:4700:10::6814:179a",
+        "2606:4700:10::ac42:93f3"
+      ]
+    },
+    "scan": {
+      "target": "127.0.0.1",
+      "target_ip": "127.0.0.1",
+      "ports": [
+        22,
+        9012
+      ],
+      "results": [
+        {
+          "host": "127.0.0.1",
+          "port": 22,
+          "status": "open",
+          "detalhe": "",
+          "decorrido_ms": 1.1
+        },
+        {
+          "host": "127.0.0.1",
+          "port": 9012,
+          "status": "open",
+          "detalhe": "",
+          "decorrido_ms": 0.5
+        }
+      ],
+      "limited_to": "127.0.0.1 ou IP do proprio host; no maximo 20 portas"
+    },
+    "capture": {
+      "iface": "lo",
+      "filter": "tcp",
+      "seconds": 3,
+      "raw_packets": 66,
+      "packets": 29,
+      "top_pairs": [
+        {
+          "pair": "127.0.0.1->127.0.0.1:22",
+          "packets": 6
+        },
+        {
+          "pair": "127.0.0.1->127.0.0.1:9012",
+          "packets": 6
+        },
+        {
+          "pair": "127.0.0.1->127.0.0.1:36024",
+          "packets": 3
+        },
+        {
+          "pair": "127.0.0.1->127.0.0.1:36016",
+          "packets": 2
+        },
+        {
+          "pair": "127.0.0.1->127.0.0.1:60214",
+          "packets": 2
+        }
+      ],
+      "pcap": "evidencias/agente_captura_20261212_141253.pcap"
+    }
+  }
+}
